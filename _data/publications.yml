@@ -1,3 +1,91 @@
+- title: 'Tracking Any Point with Agentic Visual Reasoning'
+  # Figure 1 from the linked paper, licensed under CC BY 4.0.
+  image: /resources/agentap.png
+  image_style: 'margin-top: 10px; margin-bottom: 10px;'
+  image_alt: 'AgenTAP uses visual tools to locate a point on a cyclist after it reappears from behind a tree.'
+  image_link: https://arxiv.org/abs/2611.34943
+  authors:
+  - name: Xuweiyi Chen
+    url: https://xuweiyichen.github.io/
+    mark: '*‡'
+  - name: Jin Yao
+    url: https://yaojin17.github.io/
+    mark: '*'
+  - name: Linzhan Mou
+    url: https://linzhanmou.com/
+    mark: '*'
+  - name: Lei Gong
+  - name: Di Liu
+    url: https://lsn33096.github.io/
+  - name: Cheng Zhang
+    url: https://holmes969.github.io/
+  - name: Ziqiao Ma
+    url: https://mars-tin.github.io/
+  - name: Sihan Xu
+    url: https://sihanxu.me/
+  - name: Adam W. Harley
+    url: https://adamharley.com/
+  - name: Shengyi Qian
+    self: true
+    mark: †
+  - name: Zezhou Cheng
+    url: https://www.cs.virginia.edu/~zc3bp/
+    mark: †
+  body:
+  - kind: venue
+    tag: p
+    text: arXiv 2026.
+  - kind: links
+    tag: p
+    links:
+    - label: project page
+      url: https://agentap.cs.virginia.edu/
+    - label: paper
+      url: https://arxiv.org/abs/2611.34943
+    - label: OpenReview
+      url: https://openreview.net/forum?id=rdSmcw9RRM
+    - label: code
+      url: https://github.com/UVA-Computer-Vision-Lab/agentap
+- title: 'Spreadsheet-RL: Advancing Large Language Model Agents on Realistic Spreadsheet Tasks via Reinforcement Learning'
+  # Figure 2 from the linked paper, licensed under CC BY-SA 4.0.
+  image: /resources/spreadsheet_rl.png
+  image_style: 'margin-top: 10px; margin-bottom: 10px;'
+  image_alt: 'Spreadsheet-RL workflow for constructing training tasks, editing spreadsheets in Excel, and verifying outcomes to compute rewards.'
+  image_link: https://arxiv.org/abs/2605.22642
+  authors:
+  - name: Banghao Chi
+    mark: '*'
+  - name: Yining Xie
+    mark: '*'
+  - name: Mingyuan Wu
+    url: https://mingyuan1997.github.io/
+    mark: '*†'
+  - name: Jingcheng Yang
+    url: https://jingcheng.me/
+  - name: Jize Jiang
+  - name: Zhaoheng Li
+  - name: Shengyi Qian
+    self: true
+  - name: Minjia Zhang
+    url: https://minjiazhang.github.io/
+  - name: Klara Nahrstedt
+    url: https://monet.cs.illinois.edu/people/klara/
+  - name: Rui Hou
+  - name: Xiangjun Fan
+  - name: Hanchao Yu
+  body:
+  - kind: venue
+    tag: p
+    text: arXiv 2026.
+  - kind: links
+    tag: p
+    links:
+    - label: paper
+      url: https://arxiv.org/abs/2605.22642
+    - label: OpenReview
+      url: https://openreview.net/forum?id=XXce8BsDpV
+    - label: code
+      url: https://github.com/Spreadsheet-RL/Spreadsheet-RL
 - title: 'Unbundling Multimodal Vision Encoding'
   image: /resources/unbundling.png
   image_style: 'margin-top: 10px; margin-bottom: 10px;'
