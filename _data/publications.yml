@@ -42,50 +42,8 @@
       url: https://agentap.cs.virginia.edu/
     - label: paper
       url: https://arxiv.org/abs/2611.34943
-    - label: OpenReview
-      url: https://openreview.net/forum?id=rdSmcw9RRM
     - label: code
       url: https://github.com/UVA-Computer-Vision-Lab/agentap
-- title: 'Spreadsheet-RL: Advancing Large Language Model Agents on Realistic Spreadsheet Tasks via Reinforcement Learning'
-  # Figure 2 from the linked paper, licensed under CC BY-SA 4.0.
-  image: /resources/spreadsheet_rl.png
-  image_style: 'margin-top: 10px; margin-bottom: 10px;'
-  image_alt: 'Spreadsheet-RL workflow for constructing training tasks, editing spreadsheets in Excel, and verifying outcomes to compute rewards.'
-  image_link: https://arxiv.org/abs/2605.22642
-  authors:
-  - name: Banghao Chi
-    mark: '*'
-  - name: Yining Xie
-    mark: '*'
-  - name: Mingyuan Wu
-    url: https://mingyuan1997.github.io/
-    mark: '*†'
-  - name: Jingcheng Yang
-    url: https://jingcheng.me/
-  - name: Jize Jiang
-  - name: Zhaoheng Li
-  - name: Shengyi Qian
-    self: true
-  - name: Minjia Zhang
-    url: https://minjiazhang.github.io/
-  - name: Klara Nahrstedt
-    url: https://monet.cs.illinois.edu/people/klara/
-  - name: Rui Hou
-  - name: Xiangjun Fan
-  - name: Hanchao Yu
-  body:
-  - kind: venue
-    tag: p
-    text: arXiv 2026.
-  - kind: links
-    tag: p
-    links:
-    - label: paper
-      url: https://arxiv.org/abs/2605.22642
-    - label: OpenReview
-      url: https://openreview.net/forum?id=XXce8BsDpV
-    - label: code
-      url: https://github.com/Spreadsheet-RL/Spreadsheet-RL
 - title: 'Unbundling Multimodal Vision Encoding'
   image: /resources/unbundling.png
   image_style: 'margin-top: 10px; margin-bottom: 10px;'
@@ -192,6 +150,44 @@
       url: https://arxiv.org/abs/2609.03109
     - label: code
       url: https://github.com/UIUC-MONET/SLIDEFORGE
+- title: 'Spreadsheet-RL: Advancing Large Language Model Agents on Realistic Spreadsheet Tasks via Reinforcement Learning'
+  # Figure 2 from the linked paper, licensed under CC BY-SA 4.0.
+  image: /resources/spreadsheet_rl.png
+  image_style: 'margin-top: 10px; margin-bottom: 10px;'
+  image_alt: 'Spreadsheet-RL workflow for constructing training tasks, editing spreadsheets in Excel, and verifying outcomes to compute rewards.'
+  image_link: https://arxiv.org/abs/2605.22642
+  authors:
+  - name: Banghao Chi
+    mark: '*'
+  - name: Yining Xie
+    mark: '*'
+  - name: Mingyuan Wu
+    url: https://mingyuan1997.github.io/
+    mark: '*†'
+  - name: Jingcheng Yang
+    url: https://jingcheng.me/
+  - name: Jize Jiang
+  - name: Zhaoheng Li
+  - name: Shengyi Qian
+    self: true
+  - name: Minjia Zhang
+    url: https://minjiazhang.github.io/
+  - name: Klara Nahrstedt
+    url: https://monet.cs.illinois.edu/people/klara/
+  - name: Rui Hou
+  - name: Xiangjun Fan
+  - name: Hanchao Yu
+  body:
+  - kind: venue
+    tag: p
+    text: arXiv 2026.
+  - kind: links
+    tag: p
+    links:
+    - label: paper
+      url: https://arxiv.org/abs/2605.22642
+    - label: code
+      url: https://github.com/Spreadsheet-RL/Spreadsheet-RL
 - title: 'Beyond Language Modeling: An Exploration of Multimodal Pretraining'
   image: /resources/beyondllms.png
   image_style: 'margin-top: 10px; margin-bottom: 10px;'
