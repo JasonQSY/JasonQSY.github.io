@@ -1,3 +1,5 @@
+- date: 2026/12
+  text: Two of our papers, <a href="https://arxiv.org/abs/2611.17334">Unbundling Multimodal Vision Encoding</a> and <a href="https://arxiv.org/abs/2605.22642">Spreadsheet-RL</a>, have been accepted to ICLR 2027!
 - date: 2026/08
   text: Excited to announce <a href="https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model/">Muse Glimmer</a>, an open-weight 30B multimodal agentic model designed to run on a single consumer GPU!
 - date: 2026/01

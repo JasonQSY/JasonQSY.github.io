@@ -83,7 +83,7 @@
   body:
   - kind: venue
     tag: p
-    text: arXiv 2026.
+    text: ICLR 2027.
   - kind: links
     tag: p
     links:
@@ -180,7 +180,7 @@
   body:
   - kind: venue
     tag: p
-    text: arXiv 2026.
+    text: ICLR 2027.
   - kind: links
     tag: p
     links:
